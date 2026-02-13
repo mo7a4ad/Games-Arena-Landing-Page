@@ -1,0 +1,44 @@
+/* ----------sm----------- */
+@media screen and (max-width: 640px) {
+  .w-100-sm {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  :root {
+    font-size: 8px;
+  }
+
+  .hero-left-part .hero-head {
+    font-size: 32px;
+
+    line-height: 3.9rem;
+    text-align: center;
+  }
+  .section-header .title {
+    font-size: 3.2rem;
+    line-height: 32px;
+  }
+  .what-we-do .bottom-line {
+    width: 90%;
+  }
+}
+
+/* ----------------md------------------ */
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .hero-left-part .hero-head {
+    font-size: 4.5rem;
+    line-height: 5.6rem;
+  }
+  :root {
+    font-size: 9px;
+  }
+  .what-we-do .bottom-line {
+    width: 80%;
+  }
+  .hero-section .section-container {
+    width: 70%;
+    margin: auto;
+  }
+}

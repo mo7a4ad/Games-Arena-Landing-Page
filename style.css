@@ -1,0 +1,772 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+::selection {
+  background-color: var(--main-color);
+  color: black;
+}
+:root {
+  font-size: 10px;
+
+  --main-color: rgb(203, 254, 28);
+  --Days-font-family: "Days One", sans-serif;
+  --Chakra-font-family: "Chakra Petch", sans-serif;
+}
+.hero-background {
+  background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url(./images/hero-bg.jpg) center center/cover no-repeat;
+
+  width: 100%;
+  height: 100vh;
+}
+/* ---------------------first section------------------------- */
+.hero-section {
+  font-family: var(--Chakra-font-family);
+  padding: 12rem 0 6.4rem;
+}
+.hero-section .section-inner {
+  padding: 0 7.5rem;
+}
+
+.hero-left-part .hero-head {
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 7.5rem;
+  font-family: var(--Days-font-family);
+  color: white;
+  margin-bottom: 2.4rem;
+}
+.hero-left-part .hero-head span {
+  color: var(--main-color);
+}
+.hero-left-part .hero-intro {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  color: rgb(209, 213, 220);
+  margin-bottom: 3.2rem;
+}
+
+.hero-left-part .hero-buttons button {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.6rem;
+  padding: 1.6rem 3.2rem;
+  border-radius: 1rem;
+  border: 2px solid var(--main-color);
+  position: relative;
+  overflow: hidden;
+}
+/* --------------light-effect------------------ */
+.light-effect {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.9) 50%,
+    transparent 100%
+  );
+  filter: blur(6px);
+  transition: left 0.5s;
+}
+.hero-left-part .hero-buttons button:hover .light-effect {
+  left: 100%;
+}
+/* ---------------------------------------------------------------- */
+.main-color-btn {
+  --bs-btn-color: #000;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: rgb(164, 205, 25);
+  --bs-btn-hover-border-color: rgb(164, 205, 25);
+  --bs-btn-focus-shadow-rgb: 217, 164, 6;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: rgb(164, 205, 25);
+  --bs-btn-active-border-color: rgb(164, 205, 25);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-bg: var(--main-color);
+  --bs-btn-disabled-border-color: var(--main-color);
+}
+.outline-main-color-btn {
+  --bs-btn-color: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: var(--main-color);
+  --bs-btn-focus-shadow-rgb: 255, 193, 7;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--main-color);
+  --bs-btn-active-border-color: var(--main-color);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: var(--main-color);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--main-color);
+  --bs-gradient: none;
+}
+/* --------------------hero-right-part------------------- */
+.hero-right-part {
+  height: 38.4rem;
+  background: url(./images/hero-img.png) center center/cover no-repeat;
+  border-radius: 1.2rem;
+}
+.border-image {
+  border-radius: 1.5rem;
+  padding: 0.4rem;
+  background-image: linear-gradient(
+    90deg,
+    var(--main-color),
+    rgb(12, 223, 114)
+  );
+}
+.hero-right-part .active-players {
+  padding: 2.4rem;
+  background-color: rgb(11, 14, 19);
+  border: 1px solid rgb(54, 65, 83);
+  border-radius: 1rem;
+  bottom: -2.5rem;
+  left: -2.5rem;
+}
+.hero-right-part .active-players .icon {
+  color: var(--main-color);
+  font-size: 2rem;
+}
+.hero-right-part .active-players .label {
+  color: rgb(144, 151, 165);
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.6rem;
+}
+.hero-right-part .active-players .number {
+  font-size: 2rem;
+  font-weight: 700;
+}
+/* ------------------------------------------ latest-games------------------------------------- */
+.latest-games {
+  font-family: var(--Chakra-font-family);
+  padding: 9.6rem 0;
+  background-color: rgb(11, 14, 19);
+}
+/* -----------------------section header start------------------------- */
+.section-header {
+  margin-bottom: 6.4rem;
+}
+.section-header .line {
+  width: 64px;
+  height: 2px;
+  background-image: linear-gradient(90deg, transparent, var(--main-color));
+}
+.section-header .line.right {
+  background-image: linear-gradient(90deg, var(--main-color), transparent);
+}
+.section-header .label {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  color: var(--main-color);
+  width: fit-content;
+  margin-bottom: 1.6rem;
+}
+.section-header .title {
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 4.8rem;
+  font-family: var(--Days-font-family);
+  color: white;
+}
+/* -----------------------section header end------------------------- */
+/* --------------------------Carousel start-------------------------- */
+.card-game {
+  outline: 2px solid transparent;
+  outline-offset: 0;
+  border-radius: 1.2rem;
+  transition: outline-color 0.3s ease;
+}
+.card-game .top {
+  top: -4rem;
+  left: 2rem;
+  transition: top 0.3s ease;
+}
+.card-game:hover .top {
+  top: 2rem;
+}
+.card-game .top .game-type {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.6rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: 10rem;
+  background-color: rgb(0, 0, 0, 0.3);
+}
+.card-game .top .game-type .icon {
+  color: var(--main-color);
+}
+.card-game .bottom {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  left: 2rem;
+  bottom: -6rem;
+  transition: bottom 0.3s ease;
+}
+.card-game:hover .bottom {
+  bottom: 2rem;
+}
+.card-game .background {
+  height: 50%;
+  background-image: linear-gradient(transparent, var(--main-color) 99%);
+  bottom: -100%;
+  transition: bottom 0.3s ease;
+}
+.card-game:hover .background {
+  bottom: 0%;
+}
+.card-game img {
+  /* object-fit: cover; */
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+.card-game:hover img {
+  transform: scale(1.1);
+}
+.card-game:hover {
+  cursor: pointer;
+  outline-color: var(--main-color);
+}
+/* --------------------------Carousel end-------------------------- */
+/* -----------------------------carousel buttons----------------------- */
+.carousel-buttons div button {
+  width: 5.6rem;
+  height: 5.6rem;
+  border: 2px solid rgb(153, 161, 175);
+  color: rgb(153, 161, 175);
+  background-color: transparent;
+  transition: all 0.3s ease;
+  font-size: 2rem;
+}
+
+.carousel-buttons div button:hover {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+.view {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  padding: 1.6rem 3.2rem;
+  border-radius: 1rem;
+  border: 2px solid var(--main-color);
+}
+/* ----------------------------------------end section two------------------------ */
+
+/* ----------------------------------------start section three------------------------ */
+.what-we-do {
+  font-family: var(--Chakra-font-family);
+  padding: 9.6rem 0 1rem 0;
+  background-color: rgb(11, 14, 19);
+}
+.what-we-do .title.two {
+  font-family: var(--Chakra-font-family);
+}
+.what-we-do .title.two span {
+  color: var(--main-color);
+}
+.service-card {
+  overflow: hidden;
+  border-radius: 1.4rem;
+  outline: 1px solid transparent;
+  outline-offset: 0;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 2.5rem;
+  font-family: var(--Days-font-family);
+  background-color: rgb(26, 26, 26);
+  transition: all 0.3s;
+}
+/* -------------------hover on card ------------------------ */
+.service-card:hover {
+  outline-color: var(--main-color);
+}
+.service-card:hover .icon {
+  background-color: var(--main-color);
+  color: black;
+}
+.service-card:hover .triangel.top {
+  top: 15px;
+  left: 15px;
+}
+.service-card:hover .triangel.bottom {
+  bottom: 15px;
+  right: 15px;
+}
+.service-card .triangel.top {
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(
+    135deg,
+    var(--main-color),
+    var(--main-color) 50%,
+    transparent 50%
+  );
+  top: -15px;
+  left: -15px;
+  transition: all 0.3s;
+}
+.service-card .triangel.bottom {
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    transparent 50%,
+    var(--main-color) 50%
+  );
+  bottom: -15px;
+  right: -15px;
+  transition: all 0.3s;
+}
+.services-grid img {
+  border-radius: 1.4rem;
+}
+.service-card .icon {
+  color: var(--main-color);
+  font-size: 2.5rem;
+  width: 6.4rem;
+  height: 6.4rem;
+  border-radius: 1rem;
+  background-color: rgb(30, 41, 57);
+  margin-bottom: 1.6rem;
+  transition: all 0.3s;
+}
+.what-we-do .bottom-line {
+  width: 50%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--main-color) 30%,
+    var(--main-color) 70%,
+    transparent 100%
+  );
+
+  box-shadow: 0 0 8px var(--main-color);
+  margin-top: 50px;
+}
+
+/* ---------------------------------- animation -section------------------- */
+.animation {
+  height: 35rem;
+  background: radial-gradient(var(--main-color), rgb(11, 14, 19) 70%);
+  padding-top: 4.2rem;
+}
+.animation-bars {
+  margin-top: 4.2rem;
+}
+.animation .bar {
+  height: 9.6rem;
+  background: linear-gradient(
+    90deg,
+    rgb(16, 24, 40) 0%,
+    transparent 10%,
+    transparent 90%,
+    rgb(16, 24, 40) 100%
+  );
+}
+.animation .bar img {
+  height: 9.6rem;
+  width: 9.6rem;
+  border-radius: 1.4rem;
+}
+.animation .bar .scroll-left {
+  animation: scroll-left 30s linear infinite;
+}
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.animation .bar .scroll-right {
+  animation: scroll-right 30s linear infinite;
+}
+@keyframes scroll-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+/* ---------------------------------- our team-------------------------- */
+.our-team {
+  background-color: rgb(11, 14, 19);
+  font-family: var(--Chakra-font-family);
+  padding: 6.6rem 0;
+}
+.about {
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 2.8rem;
+  color: rgb(107, 113, 124);
+  margin-top: 2.4rem;
+}
+.our-team .member-card {
+  background: url(./images/avatar-1.png) center center / cover no-repeat;
+  /* width: 100%; */
+  height: 32rem;
+  border-radius: 1.6rem;
+  z-index: 0;
+  overflow: hidden;
+  transition: filter 0.5s ease;
+}
+.our-team .member-card::before {
+  content: "";
+  width: 101%;
+  height: 103%;
+  background-color: rgb(0, 0, 0, 0.5);
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  transition: top 0.8s ease;
+  backdrop-filter: grayscale(100%);
+}
+.our-team .member-card:hover {
+  cursor: pointer;
+}
+.our-team .member-card:hover::before {
+  top: -110%;
+}
+/* cards images */
+.our-team .member-card.two {
+  background: url(./images/avatar-2.png) center center / cover no-repeat;
+}
+.our-team .member-card.three {
+  background: url(./images/avatar-3.png) center center / cover no-repeat;
+}
+.our-team .member-card.four {
+  background: url(./images/avatar-4.png) center center / cover no-repeat;
+}
+.our-team .member-card.five {
+  background: url(./images/avatar-5.png) center center / cover no-repeat;
+}
+.our-team .member-card.six {
+  background: url(./images/avatar-6.png) center center / cover no-repeat;
+}
+.our-team .member-card.seven {
+  background: url(./images/avatar-7.png) center center / cover no-repeat;
+}
+.our-team .member-card.eight {
+  background: url(./images/avatar-8.png) center center / cover no-repeat;
+}
+/* ----------------------------- */
+.our-team .member-card .member-info {
+  margin: 2rem;
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1rem;
+}
+
+.our-team .member-card .name {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  font-family: var(--Days-font-family);
+  color: white;
+  width: 99.8%;
+}
+
+.our-team .member-card .game-name {
+  font-size: 1.4rem;
+  color: var(--main-color);
+}
+
+.our-team .member-card .acheivment {
+  font-size: 1.2rem;
+  color: rgb(151, 159, 173);
+}
+
+.our-team .member-card .kind {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--main-color);
+  position: absolute;
+  right: 0;
+  top: 75%;
+  transform: rotate(90deg);
+  transform-origin: center;
+  display: inline-block;
+}
+/* --------------------- contact us section------------------------- */
+.contact-us {
+  background-color: rgb(14, 19, 30);
+  font-family: var(--Chakra-font-family);
+  padding: 9.6rem 0;
+}
+.cards {
+  padding: 3.2rem;
+  background-color: rgb(30, 41, 57);
+  border-radius: 1.6rem;
+  margin-bottom: 3.2rem;
+}
+.contact-card .contact-icon {
+  width: 6.4rem;
+  height: 6.4rem;
+  font-size: 2.5rem;
+  background-color: var(--main-color);
+  color: black;
+}
+.contact-card .label {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  font-family: var(--Days-font-family);
+}
+.disc {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  color: rgb(135, 144, 158);
+}
+.our-community .label {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 3.2rem;
+  font-family: var(--Days-font-family);
+  margin-bottom: 1.6rem;
+}
+.our-community .disc {
+  color: black;
+  margin-bottom: 2.4rem;
+}
+.our-community .icon {
+  font-size: 2rem;
+  width: 4.8rem;
+  height: 4.8rem;
+  color: var(--main-color);
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+.our-community .icon::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: var(--main-color);
+  opacity: 0.1;
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+}
+.our-community .icon:hover::before {
+  top: 0;
+}
+.our-community .icon:hover {
+  cursor: pointer;
+}
+.our-community {
+  background: linear-gradient(90deg, var(--main-color), rgb(12, 223, 114));
+}
+/* -----------------------------right part------------------------- */
+.contact-us .right {
+  background-color: rgb(30, 41, 57);
+  border-radius: 1.6rem;
+}
+/* -------------form------------------ */
+.form-header {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 3.2rem;
+  font-family: var(--Days-font-family);
+}
+.contact-us form label {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 2rem;
+  margin-bottom: 0.8rem;
+}
+.contact-us form .form-check label {
+  font-weight: 400;
+}
+.contact-us form button {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  padding: 1.6rem 2.4rem;
+  border-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+.contact-us form button:hover .light-effect {
+  left: 100%;
+}
+.contact-us form input,
+.contact-us form select,
+.contact-us form textarea {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  padding: 1.2rem 1.6rem;
+  border-radius: 1rem;
+  background-color: rgb(54, 65, 83);
+  border-color: rgb(112, 120, 132);
+}
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--main-color) !important;
+  border-width: 3px;
+  box-shadow: none !important;
+}
+.form-control:focus,
+.form-select:focus {
+  background-color: rgb(54, 65, 83) !important;
+}
+/* ------------- */
+.form-check-input {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background-color: transparent;
+}
+.form-control {
+  color: white !important;
+}
+.form-control::placeholder {
+  color: rgb(138, 144, 154) !important;
+}
+.contact-us-footer .stats-box .stats-number {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 3.2rem;
+  color: var(--main-color);
+}
+.contact-us-footer .stats-box .stats-label {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2rem;
+  color: rgb(138, 144, 154);
+}
+/* -----------------footer-------------------- */
+footer {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  font-family: var(--Chakra-font-family);
+}
+footer .icons .icon {
+  font-size: 2rem;
+}
+footer a,
+footer p {
+  text-decoration: none;
+  color: rgb(138, 144, 154);
+}
+footer a:hover {
+  color: var(--main-color);
+}
+footer li {
+  margin-bottom: 1.2rem;
+}
+footer h5,
+footer h6 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  margin-bottom: 2.4rem;
+  font-family: var(--Days-font-family);
+}
+footer h5 {
+  color: var(--main-color);
+  font-family: var(--Chakra-font-family);
+}
+/* -----------------nav bar------------------------- */
+.navbar {
+  background-color: rgb(11, 14, 19);
+  padding: 1rem 0;
+  font-family: var(--Chakra-font-family);
+  border-bottom: 1px solid rgb(30, 41, 57);
+}
+
+.navbar .navbar-brand {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 2.8rem;
+  font-family: var(--Chakra-font-family);
+  color: var(--main-color);
+  margin-right: 3.2rem;
+}
+.navbar .nav-item a {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  font-family: var(--Chakra-font-family);
+  color: white !important;
+}
+.navbar .nav-item a:hover {
+  color: var(--main-color) !important;
+}
+.navbar .nav-item:first-child a {
+  color: var(--main-color) !important;
+}
+.navbar button {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+  padding: 0.8rem 2.4rem;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.navbar button:hover .light-effect {
+  left: 100%;
+}
+.navbar .nav-end {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.4rem;
+  color: white;
+}
+.nav-end .icon:hover {
+  color: var(--main-color);
+  cursor: pointer;
+}
+/* ----------------------navbar toggler-------------------------- */
+.navbar-toggler span {
+  font-size: 3rem !important;
+}
+.navbar-toggler {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.navbar-toggler:focus {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.bars:hover {
+  color: var(--main-color);
+}
+
+.navbar-collapse.show ul.navbar-nav {
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  margin-top: 1rem;
+}
+/* ---------------scroll spy---------------------- */
+.navbar .nav-link.active {
+  color: var(--main-color) !important;
+}
